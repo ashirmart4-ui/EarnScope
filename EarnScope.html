@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EarnScope - Work From Home & Earn Daily</title>
+<link href="https://fonts.googleapis.com/css2?family=Jameel+Noori:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Jameel Noori',sans-serif;background:#f5f5f7;color:#333;scroll-behavior:smooth;overflow-x:hidden;}
+a{text-decoration:none;transition:0.3s;}a:hover{opacity:0.9;}
+nav{display:flex;justify-content:center;gap:30px;padding:20px 0;background:rgba(255,255,255,0.95);position:sticky;top:0;z-index:10;box-shadow:0 5px 20px rgba(0,0,0,0.1);}
+nav a{font-weight:700;color:#1f1f1f;font-size:1.1em;}nav a:hover{color:#ff5e62;}
+section{padding:100px 20px;text-align:center;opacity:0;transform:translateY(50px);transition: all 1s ease;position:relative;overflow:hidden;}
+section.active{opacity:1;transform:translateY(0);}
+.section-title{font-size:3em;background:linear-gradient(45deg,#ff5e62,#ff9966,#ff5e62);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:40px;}
+.box{background:white;padding:50px;border-radius:25px;margin-bottom:40px;box-shadow:0 15px 35px rgba(0,0,0,0.12);transition: transform 0.4s, box-shadow 0.4s;}
+.box:hover{transform:translateY(-15px);box-shadow:0 25px 50px rgba(0,0,0,0.15);}
+.btn{background: linear-gradient(135deg,#ff5e62,#ff9966);color:white;padding:18px 45px;border-radius:50px;font-weight:700;font-size:1.2em;letter-spacing:1px;transition:0.5s;box-shadow:0 10px 25px rgba(255,94,98,0.5);cursor:pointer;}
+.btn:hover{background:linear-gradient(135deg,#ff9966,#ff5e62);box-shadow:0 15px 35px rgba(255,94,98,0.7);}
+.contact-links a{display:inline-block;margin:12px 20px;color:#ff5e62;font-weight:700;padding:15px 30px;border:2px solid #ff5e62;border-radius:50px;transition:0.4s;}
+.contact-links a:hover{background:#ff5e62;color:white;border-color:#ff9966;box-shadow:0 8px 25px rgba(255,94,98,0.4);}
+header{background:linear-gradient(270deg,#ff5e62,#ff9966,#ff5e62);border-radius:40px;max-width:900px;margin:50px auto;padding:80px 20px;text-align:center;color:white;animation:gradientBG 15s ease infinite;box-shadow:0 15px 50px rgba(0,0,0,0.3);position:relative;}
+header h1{font-size:3em;margin-bottom:20px;text-shadow:2px 2px 15px rgba(0,0,0,0.3);}
+header p{font-size:1.3em;margin-bottom:30px;}
+@keyframes gradientBG{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+footer{text-align:center;padding:60px 20px;background:#1f1f1f;color:white;border-radius:60px 60px 0 0;font-weight:500;letter-spacing:0.5px;}
+#signupForm{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background: rgba(0,0,0,0.7);z-index:1000;justify-content:center;align-items:center;}
+#signupForm .form-content{background:white;padding:40px;border-radius:25px;max-width:400px;width:90%;text-align:center;box-shadow:0 15px 50px rgba(0,0,0,0.3);position:relative;}
+#signupForm input{width:90%;padding:12px;margin:10px 0;border-radius:10px;border:1px solid #ccc;font-size:1em;}
+#signupForm button{margin-top:15px;width:95%;padding:15px;border:none;border-radius:50px;background:linear-gradient(135deg,#ff5e62,#ff9966);color:white;font-weight:700;font-size:1.1em;cursor:pointer;box-shadow:0 10px 25px rgba(255,94,98,0.5);}
+#signupForm button:hover{background:linear-gradient(135deg,#ff9966,#ff5e62);box-shadow:0 15px 35px rgba(255,94,98,0.7);}
+#signupForm .close-btn{position:absolute;top:15px;right:20px;font-size:1.5em;cursor:pointer;color:#ff5e62;}
+.floating-icon{position:absolute;width:15px;height:15px;background:radial-gradient(circle,#ff5e62,#ff9966);border-radius:50%;animation:float 6s ease-in-out infinite;opacity:0.8;}
+@keyframes float{0%{transform:translateY(0px) translateX(0);}50%{transform:translateY(-20px) translateX(15px);}100%{transform:translateY(0px) translateX(0);}}
+@media(max-width:768px){header{max-width:90%;padding:50px 20px;}header h1{font-size:2em;}header p{font-size:1em;}.section-title{font-size:2.2em;}nav{flex-direction:column;gap:15px;}}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="floating-icon" style="top:20%; left:10%; animation-duration:5s;"></div>
+<div class="floating-icon" style="top:40%; left:80%; animation-duration:7s;"></div>
+<div class="floating-icon" style="top:70%; left:50%; animation-duration:6s;"></div>
+
+<section id="home">
+<header>
+<h1>Welcome to EarnScope</h1>
+<p>Professional online work opportunities. Earn daily from home with flexible tasks.</p>
+<button class="btn" onclick="openForm()">Join Now</button>
+</header>
+</section>
+
+<section id="about">
+<h2 class="section-title">About EarnScope</h2>
+<div class="box">
+<p>EarnScope connects you with legitimate online work opportunities including handwritten assignments, typing jobs, and other simple tasks. Earn daily income conveniently from home.</p>
+<p>Our goal is to provide reliable, accessible, and profitable online work for everyone.</p>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="box"><h3>Handwritten Work</h3><p>Submit clear and neat handwritten assignments and receive daily payment.</p></div>
+<div class="box"><h3>Typing Work</h3><p>Fast and accurate typing tasks available 2-4 hours daily for consistent earnings.</p></div>
+<div class="box"><h3>Other Online Tasks</h3><p>Complete surveys, micro-tasks, and simple online jobs to supplement your income.</p></div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact & Join</h2>
+<div class="box contact-links">
+<a href="https://wa.me/923248989488" target="_blank">WhatsApp</a>
+<a href="mailto:pixelperfect2d@gmail.com">Email</a>
+<a href="https://www.instagram.com/pixelperfect2d" target="_blank">Instagram</a>
+<button class="btn" onclick="openForm()">Sign Up Now</button>
+</div>
+</section>
+
+<footer>
+&copy; 2026 EarnScope. All rights reserved.
+</footer>
+
+<div id="signupForm">
+<div class="form-content">
+<span class="close-btn" onclick="closeForm()">&times;</span>
+<h2>Sign Up</h2>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="WhatsApp Number" required>
+<button onclick="submitForm()">Submit</button>
+</div>
+</div>
+
+<script>
+const sections=document.querySelectorAll('section');
+const observer=new IntersectionObserver((entries)=>{
+entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('active');}});
+},{threshold:0.3});
+sections.forEach(section=>observer.observe(section));
+
+function openForm(){document.getElementById('signupForm').style.display='flex';}
+function closeForm(){document.getElementById('signupForm').style.display='none';}
+function submitForm(){
+const name=document.querySelector('#signupForm input[type="text"]').value;
+const email=document.querySelector('#signupForm input[type="email"]').value;
+const whatsapp=document.querySelector('#signupForm input[type="tel"]').value;
+if(name && email && whatsapp){
+alert(`Thank you ${name}! Your request has been received.\nWe will contact you soon.`);
+closeForm();
+}else{alert('Please fill all fields.');}}
+</script>
+
+</body>
+</html>
